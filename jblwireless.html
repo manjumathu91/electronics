@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Electronics Gadgets</title>
+    <!--Tailwind Css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Broostrap Icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+
+       <style>
+        * {
+            box-sizing: border-box;
+
+        }
+        body {
+            font-family: 'Comme';
+            overflow-x: hidden;
+        }
+         .strike-through {
+        text-decoration: line-through;
+        text-decoration-color: #9CA3AF; /* gray-400 */
+        text-decoration-thickness: 1px;
+    }
+       </style>
+    
+</head>
+<body>
+<!--Green Top Bar-->
+    <div class="bg-[#1796A5] text-white text-center py-2 text-sm font-semibold tracking-wide uppercase">
+  Summer Sale is Back! Get upto 40% Discount on Headphones!
+     </div>
+<!--Nav Bar-->
+    <nav class="bg-white px-6 md:px-12 py-4 shadow-sm relative border-b border-gray-100">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <a href="index.html" class="flex flex-col items-center">
+                <img src="./assets/image/logo.png" alt="ST" class="h-12 w-auto">  </a>
+
+          <label for="menu-toggle" class="lg:hidden cursor-pointer block text-gray-700">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </label>
+
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <div class="hidden lg:flex items-center space-x-12">
+                <a href="#" class="font-bold  text-[#1796A5] underline  tracking-wide text-sm uppercase" style="font-size: 18px;">Categories</a>
+                <a href="about.html" class="font-bold text-gray-800 hover:text-[#1796A5] hover:underline tracking-wide text-sm uppercase" style="font-size: 18px;">About Us</a>
+            </div>
+
+            <div class="hidden lg:flex items-center space-x-6">
+                <div class="relative flex items-center border-2 border-[#1796A5] rounded-full px-4 py-1.5 w-64">
+                    <input type="text" placeholder="Search" class="outline-none text-sm  w-full bg-transparent">
+                    <a href="index.html"><img src="./assets/image/search home.png" class="h-4 w-4 opacity-70"></a>
+                </div>
+                <a href="cart.html" class="hover:scale-110 transition-transform"><img src="./assets/image/cart home.png" class="h-6 w-6"></a>
+                <a href="user.html" class="hover:scale-110 transition-transform"><img src="./assets/image/user home.png" class="h-6 w-6"></a>
+            </div>
+
+            <div class="peer-checked:flex hidden flex-col lg:hidden absolute top-full left-0 w-full bg-white shadow-xl z-50 p-6 space-y-4 border-t-2 border-gray-50">
+                <a href="#" class="font-bold text-gray-800 text-lg border-b pb-2">Categories</a>
+                <a href="about.html" class="font-bold text-gray-800 text-lg border-b pb-2">About Us</a>
+                <div class="flex items-center justify-around py-4 bg-gray-50 rounded-lg">
+                    <img src="./assets/image/search home.png" class="h-6 w-6">
+                    <a href="cart.html" class="hover:scale-110 transition-transform"><img src="./assets/image/cart home.png" class="h-6 w-6"></a>
+                    <a href="user.html" class="hover:scale-110 transition-transform"><img src="./assets/image/user home.png" class="h-6 w-6"></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+      <div class="bg-[#248283] w-full py-4 px-6 md:px-20 mb-8">
+    <div class="max-w-7xl mx-auto">
+        <h2 class="text-white text-2xl md:text-3xl font-bold font-['Comme']">JBL JRZ70nc Wireless Headset</h2>
+    </div>
+</div>
+   <section class="max-w-7xl mx-auto px-4 sm:px-10 py-8 font-['Comme'] 2xl:max-w-[1920px]">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start 2xl:max-w-full">
+        
+        <div class="lg:col-span-8 flex flex-col md:flex-row gap-6">
+            
+            <div class="flex-1 flex-wrap bg-white border border-gray-100 rounded-[32px] p-6 shadow-sm flex justify-center  cursor-pointer hover:border-[#248283] items-center overflow-hidden min-h-[350px] md:min-h-[500px]">
+                <img src="./assets/image/headphones pro 1.png" class="w-full h-auto object-contain max-h-[500px]" alt="Main Product">
+            </div>
+            
+            <div class="flex flex wrap md:flex-col gap-4 overflow-x-auto md:overflow-visible pb-2 md:pb-0 scrollbar-hide 2xl:max-w-full">
+                <div class="w-20 h-20 md:w-28 md:h-28 2xl:h-50 2xl:w-50 border-2 border-[#248283] rounded-2xl overflow-hidden flex-shrink-0 cursor-pointer shadow-md">
+                    <img src="./assets/image/headphones pro 1.png" class="w-full h-full object-cover">
+                </div>
+                <div class="w-20 h-20 md:w-28 md:h-28  2xl:h-50 2xl:w-50 border border-gray-200 rounded-2xl overflow-hidden flex-shrink-0 cursor-pointer hover:border-[#248283]">
+                    <img src="./assets/image/headphones pro 2.png" class="w-full h-full object-cover">
+                </div>
+                <div class="w-20 h-20 md:w-28 md:h-28 2xl:h-50 2xl:w-50 border border-gray-200 rounded-2xl overflow-hidden flex-shrink-0 cursor-pointer hover:border-[#248283]">
+                    <img src="./assets/image/headphones pro 3.png" class="w-full h-full object-cover">
+                </div>
+                <div class="w-20 h-20 md:w-28 md:h-28 2xl:h-50 2xl:w-50 border border-gray-200 rounded-2xl overflow-hidden flex-shrink-0 cursor-pointer hover:border-[#248283]">
+                    <img src="./assets/image/headphones pro 4.png" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-4 space-y-6">
+            <div class="space-y-2">
+                <p class="text-gray-500 text-lg">JBL</p>
+                <h1 class="text-xl md:text-4xl 2xl:text-5xl font-bold text-black leading-tight">JBL JRZ70nc Wireless Headset</h1>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-[#248283] text-3xl mb-3 2xl:text-4xl">₹ 1450</h3>
+                <p class="text-[10px] md:text-xs 2xl:text-2xl text-gray-400 font-bold uppercase tracking-widest">TAX INCLUDED | SHIPPING CALCULATED AT CHECKOUT</p>
+                <p class="text-xs 2xl:text-xl text-gray-400">Reference ID: 124578482</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4 pt-4">
+                <div class="flex items-center border-2 border-gray-200 rounded-xl px-4 py-2 bg-white w-full sm:w-auto justify-between sm:justify-center">
+                    <button class="text-2xl 2xl:text-3xl font-bold px-2 hover:text-[#248283]">-</button>
+                    <input type="text" value="1" class="w-10 bg-[#248283] text-white  text-center rounded-sm font-bold  text-xl outline-none">
+                    <button class="text-2xl 2xl:text-5xl font-bold px-2 hover:text-[#248283]">+</button>
+                </div>
+                <a href="#" class="w-full sm:flex-1 3xl:text-3xl bg-[#248283] text-white py-4 text-center rounded-xl font-bold text-lg hover:shadow-lg active:scale-95 transition-all">
+                    Add to Cart
+                </a>
+            </div>
+
+            <div class="pt-8 space-y-5 border-t border-gray-200">
+                <div class="flex items-center gap-4 text-gray-700">
+                    <i class="bi bi-truck text-2xl"></i>
+                    <span class="text-sm 2xl:text-3xl font-semibold">Free shipping on all orders over 450 rupees</span>
+                </div>
+                <div class="flex items-center gap-4 text-gray-700">
+                    <i class="bi bi-clock-history text-2xl"></i>
+                    <span class="text-sm  2xl:text-3xl font-semibold">Delivery in 3-4 working days shipping & return</span>
+                </div>
+                <a href="#" class="text-green-500 font-bold text-sm  2xl:text-3xl underline block ml-10">Free delivery and return policies</a>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="max-w-7xl 2xl:max-w-7xl mx-auto  md:px-16 py-12 font-['Comme'] 2xl:max-w-[1920px]">
+    
+    <div class="max-w-4xl text-[26px] space-y-6 text-gray-800 ">
+        
+        <ul class="list-none list-outside pl-6 space-y-4 text-base md:text-[17px] leading-relaxed marker:text-gray-800">
+            
+            <li class="flex gap-3  2xl:gap-5">
+                <span class="text-[26px] 2xl:text-3xl leading-none mt-2 ">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-4xl   ">Enjoy up to 36 hours of music</span>
+            </li>
+            
+            <li class="flex  gap-3 2xl:gap-5 ">
+                <span class="text-[26px] 2xl:text-3xl  leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl ">A quick 10-minute charge gifts you an additional 2 hours of playback</span>
+            </li>
+            
+            <li class="flex  gap-3 2xl:gap-5 ">
+                <span class="text-[26px] 2xl:text-3xl  leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl ">13mm dynamic driver and innovative torus design, coupled with BassUp technology</span>
+            </li>
+            
+            <li class="flex  gap-3 2xl:gap-5 ">
+                <span class="text-[26px] 2xl:text-3xl  leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl ">Crafted with a semi-in-ear design, and weighing a mere 3.3g, these Bluetooth wireless earbuds stay secure in your ears</span>
+            </li>
+            
+            <li class="flex  gap-3 2xl:gap-5 ">
+                <span class="text-[26px]  2xl:text-3xl leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl ">AI-powered noise reduction technology that precisely isolates your voice from background noise</span>
+            </li>
+            
+            <li class="flex gap-3 ">
+                <span class="text-[26px] 2xl:text-3xl leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl">With dual-mic ENC, maintain pristine call clarity even in bustling environments</span>
+            </li>
+            
+            <li class="flex  gap-3  2xl:gap-5">
+                <span class="text-[26px] 2xl:text-3xl leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl">22 preset EQ settings and customizable EQ options via the app</span>
+            </li>
+            
+            <li class="flex gap-3  2xl:gap-5">
+                <span class="text-[26px]  2xl:text-3xlleading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl">Specialized Game Mode - hear every footstep and shot with enhanced clarity, giving you the advantage in every play</span>
+            </li>
+            
+            <li class="flex  gap-3 2xl:gap-5 ">
+                <span class="text-xl 2xl:text-3xl leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl">Manage your audio playback, adjust volume, and answer calls with a simple touch of the semi-in-ear wireless earbuds</span>
+            </li>
+            
+            <li class="flex  gap-3 2xl:gap-5 ">
+                <span class="text-xl 2xl:text-3xl leading-none pt-1">•</span>
+                <span class="flex-1 text-[26px] 2xl:text-3xl">Customize your touch settings through the app for a personalized experience</span>
+            </li>
+        </ul>
+    </div>
+</section>
+     <section class="max-w-7xl mx-auto px-4 md:px-10 py-16 font-['Comme'] overflow-x-hidden">
+    
+    <h2 class="text-xl md:text-2xl font-bold text-black tracking-widest mb-10 uppercase text-center md:text-left">
+        More to Buy
+    </h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-8">
+        
+        <a href="product-link.html" class="block group space-y-4 border border-gray-100 p-2 rounded-2xl hover:border-gray-200 hover:shadow-lg transition-all bg-white overflow-hidden">
+            
+            <div class="aspect-square w-full rounded-xl overflow-hidden bg-gray-50 flex justify-center items-center">
+                <img src="./assets/image/earbuds 10.png" class="w-[85%] h-auto object-contain group-hover:scale-105 transition-transform duration-300" alt="Anker Headphones">
+            </div>
+            
+            <div class="space-y-1.5 px-1.5 pb-2">
+                <h3 class="text-sm md:text-base font-semibold text-black leading-tight break-words">
+                    Anker Soundcore H30i Headphones
+                </h3>
+                
+                <p class="text-xs md:text-sm text-gray-500 font-medium">Anker</p>
+                
+                <div class="flex items-center gap-3 pt-1">
+                    <span class="text-xs md:text-sm text-gray-400 font-medium strike-through">
+                        ₹ 2000
+                    </span>
+                    <span class="text-lg md:text-xl font-bold text-[#248283]">
+                        ₹ 1800
+                    </span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="product-link.html" class="block group space-y-4 border border-gray-100 p-2 rounded-2xl hover:border-gray-200 hover:shadow-lg transition-all bg-white overflow-hidden">
+            <div class="aspect-square w-full rounded-xl overflow-hidden bg-gray-50 flex justify-center items-center">
+                <img src="./assets/image/tablets  6.png" class="w-[85%] h-auto object-contain group-hover:scale-105 transition-transform duration-300" alt="Apple Airpods Max">
+            </div>
+            <div class="space-y-1.5 px-1.5 pb-2">
+                <h3 class="text-sm md:text-base font-semibold text-black leading-tight break-words">
+                    Apple Airpods Max Type
+                </h3>
+                <p class="text-xs md:text-sm text-gray-500 font-medium">Apple</p>
+                <div class="flex items-center gap-3 pt-1">
+                    <span class="text-xs md:text-sm text-gray-400 font-medium strike-through">
+                        ₹ 2000
+                    </span>
+                    <span class="text-lg md:text-xl font-bold text-[#248283]">
+                        ₹ 1800
+                    </span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="product-link.html" class="block group space-y-4 border border-gray-100 p-2 rounded-2xl hover:border-gray-200 hover:shadow-lg transition-all bg-white overflow-hidden">
+            <div class="aspect-square w-full rounded-xl overflow-hidden bg-gray-50 flex justify-center items-center">
+                <img src="./assets/image/headphones 4.png" class="w-[85%] h-auto object-contain group-hover:scale-105 transition-transform duration-300" alt="JBL Headset">
+            </div>
+            <div class="space-y-1.5 px-1.5 pb-2">
+                <h3 class="text-sm md:text-base font-semibold text-black leading-tight break-words">
+                    JBL JR470NC Kids Wireless Headset
+                </h3>
+                <p class="text-xs md:text-sm text-gray-500 font-medium">JBL</p>
+                <div class="flex items-center gap-3 pt-1">
+                    <span class="text-xs md:text-sm text-gray-400 font-medium strike-through">
+                        ₹ 2000
+                    </span>
+                    <span class="text-lg md:text-xl font-bold text-[#248283]">
+                        ₹ 1800
+                    </span>
+                </div>
+            </div>
+        </a>
+        
+        <a href="product-link.html" class="block group space-y-4 border border-gray-100 p-2 rounded-2xl hover:border-gray-200 hover:shadow-lg transition-all bg-white overflow-hidden">
+            <div class="aspect-square w-full rounded-xl overflow-hidden bg-gray-50 flex justify-center items-center">
+                <img src="./assets/image/apple ipad 10.png" class="w-[85%] h-auto object-contain group-hover:scale-105 transition-transform duration-300" alt="JBL Headset 2">
+            </div>
+            <div class="space-y-1.5 px-1.5 pb-2">
+                <h3 class="text-sm md:text-base font-semibold text-black leading-tight break-words">
+                    JBL JR470NC Kids Wireless Headset
+                </h3>
+                <p class="text-xs md:text-sm text-gray-500 font-medium">JBL</p>
+                <div class="flex items-center gap-3 pt-1">
+                    <span class="text-xs md:text-sm text-gray-400 font-medium strike-through">
+                        ₹ 2000
+                    </span>
+                    <span class="text-lg md:text-xl font-bold text-[#248283]">
+                        ₹ 1800
+                    </span>
+                </div>
+            </div>
+        </a>
+
+    </div>
+</section>
+   <footer class="bg-black text-white pt-16 pb-8 px-6 font-['Comme']">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">Discover</h4>
+            <ul class="space-y-4 text-white-400">
+                <li><a href="delivery terms.html" class="hover:text-white transition-colors">Delivery Terms</a></li>
+                <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+                <li><a href="how to place.html" class="hover:text-white transition-colors">How to Place Order</a></li>
+                <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">Continue Shopping</h4>
+            <ul class="space-y-4 text-gray-400">
+                <li><a href="#" class="hover:text-white transition-colors">Small Gadgets</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Gaming</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Smart Watch</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Headphones</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">S.T.Tech</h4>
+            <div class="space-y-4 text-gray-400">
+                <p>No.5, South Fairlands, <br> Yercaud Main Road, Salem, <br> Tamilnadu</p>
+                <p class="font-bold text-white">+91 90000 90101</p>
+                <p class="font-bold text-white">+91 92102 54879</p>
+                <a href="mailto:info@srtech.com" class="block hover:text-white transition-colors">info@srtech.com</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-gray-800 pt-8 text-center">
+        <div class="flex justify-center space-x-6 mb-6">
+    <a href="#" class="text-white hover:text-blue-400 transition-colors text-2xl">
+        <i class="bi bi-twitter-x"></i>
+    </a>
+    <a href="#" class="text-white hover:text-blue-600 transition-colors text-2xl">
+        <i class="bi bi-facebook"></i>
+    </a>
+    <a href="#" class="text-white hover:text-pink-500 transition-colors text-2xl">
+        <i class="bi bi-instagram"></i>
+    </a>
+    <a href="#" class="text-white hover:text-blue-500 transition-colors text-2xl">
+        <i class="bi bi-linkedin"></i>
+    </a>
+    <a href="#" class="text-white hover:text-red-500 transition-colors text-2xl">
+         <i class="bi bi-youtube"></i>
+    </a>
+</div>
+        <p class="text-gray-500 text-xl font-bold">S.T. TECH © 2020. All Rights Reserved</p>
+    </div>
+</footer>
+
+    
+</body>
+</html>
+

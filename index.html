@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Electronics Gadgets</title>
+    <!--Tailwind Css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Broostrap Icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+       
+    
+</head>
+<body>
+<!--Green Top Bar-->
+    <div class="bg-[#1796A5] text-white text-center py-2 text-sm font-semibold tracking-wide uppercase">
+  Summer Sale is Back! Get upto 40% Discount on Headphones!
+     </div>
+<!--Nav Bar-->
+    <nav class="bg-white px-6 md:px-12 py-4 shadow-sm relative border-b border-gray-100">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <a href="#" class="flex flex-col items-center">
+                <img src="./assets/image/logo.png" alt="ST" class="h-12 w-auto">  </a>
+
+          <label for="menu-toggle" class=" lg:hidden cursor-pointer block text-gray-700">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </label>
+
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <div class=" hidden lg:flex items-center space-x-12">
+                <a href="categories.html" class="font-bold text-gray-800 hover:text-[#1796A5] hover:underline  tracking-wide text-sm uppercase" style="font-size: 18px;">Categories</a>
+                <a href="about.html" class="font-bold text-gray-800 hover:text-[#1796A5] hover:underline tracking-wide text-sm uppercase" style="font-size: 18px;">About Us</a>
+            </div>
+              
+            <div class=" hidden lg:flex items-center space-x-6">
+                <div class="relative flex items-center border-2 border-[#1796A5] rounded-full px-4 py-1.5 w-64">
+                    <input type="text" placeholder="Search" class="outline-none text-sm  w-full bg-transparent">
+                    <a href="index.html"><img src="./assets/image/search home.png" class="h-4 w-4 opacity-70"></a>
+                </div>
+                <a href="cart.html" class="hover:scale-110 transition-transform"><img src="./assets/image/cart home.png" class="h-6 w-6"></a>
+                <a href="user.html" class="hover:scale-110 transition-transform"><img src="./assets/image/user home.png" class="h-6 w-6"></a>
+            </div>
+
+            <div class="peer-checked:flex hidden flex-col lg:hidden  absolute top-full left-0 w-full bg-white shadow-xl z-50 p-6 space-y-4 border-t-2 border-gray-50">
+                <a href="categories.html" class="font-bold text-gray-800 text-lg border-b pb-2">Categories</a>
+                <a href="about.html" class="font-bold text-gray-800 text-lg border-b pb-2">About Us</a>
+                <div class="flex items-center justify-around py-4 bg-gray-50 rounded-lg">
+                    <img src="./assets/image/search home.png" class="h-6 w-6">
+                    <a href="cart.html" class="hover:scale-110 transition-transform"><img src="./assets/image/cart home.png" class="h-6 w-6"> </a>
+                    <a href="user.html" class="hover:scale-110 transition-transform"><img src="./assets/image/user home.png" class="h-6 w-6"> </a>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <main>
+<!--Hero Banner section-->
+    <section class="bg-[#F6C90E]  md:min-h-[200px] flex flex-col md:flex-row items-center px-8 md:px-20 py-10 overflow-hidden relative font-['Comme']">
+    <div class="w-80% md:w-1/2 space-y-4 md:space-y-6 z-10 text-left">
+        <p class=" text-xl md:text-2xl font-medium text-gray-800">
+            45% Discount</p>
+        <h1 class="text-5xl md:text-7xl font-extrabold text-black leading-tight animate-[slideUp_1s_ease-out_forwards] opacity-0">
+              Boat Rockerz 510 <br>
+                 <span class="text-3xl md:text-5xl font-bold">Wireless Headphones</span>
+            </h1>
+            <p class="text-2xl md:text-3xl font-bold text-gray-900 animate-[slideUp_1s_ease-out_forwards] ">
+            From ₹ 750 </p>
+        <div class="pt-6">
+            <a href="#" class="inline-block bg-white text-black text-lg font-extrabold px-12 py-4 rounded-full shadow-md transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_rgba(255,255,255,0.8)] active:scale-95 uppercase">
+                Shop Now
+            </a>
+        </div>
+    </div>
+         <div class="w-full md:w-1/2 flex justify-center items-center relative h-[300px] md:h-full">
+    <img src="./assets/image/header_image-removebg-preview.png" alt="Headphones" 
+         class="h-full w-auto max-h-[350px] mr-50 md:max-h-[900px] object-contain transform scale-110 md:scale-[1.5] drop-shadow-2xl animate-image-entry">
+        </div>
+</section>
+    <section class="max-w-7xl mx-auto px-6 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 border-2 border-[#248283] rounded-2xl p-8 bg-white shadow-sm">
+        
+        <div class="flex items-center space-x-4 border-b md:border-b-0 md:border-r border-gray-200 pb-4 md:pb-0">
+            <img src="./assets/image/free shipping.png" alt="Free Shipping" class="h-10 w-10">
+            <div>
+                <h3 class="font-bold text-xl">Free Shipping</h3>
+                <p class="text-sm text-gray-500">For all Orders above 500 rupees</p>
+            </div>
+        </div>
+
+        <div class="flex items-center space-x-4 border-b md:border-b-0 md:border-r border-gray-200 pb-4 md:pb-0 px-0 md:px-4">
+            <img src="./assets/image/30 days return.png" alt="Return" class="h-10 w-10">
+            <div>
+                <h3 class="font-bold text-xl">30 Days Return</h3>
+                <p class="text-sm text-gray-500">Seamless return for 30 days</p>
+            </div>
+        </div>
+
+        <div class="flex items-center space-x-4 border-b md:border-b-0 md:border-r border-gray-200 pb-4 md:pb-0 px-0 md:px-4">
+            <img src="./assets/image/secured payment.png" alt="Payment" class="h-10 w-10">
+            <div>
+                <h3 class="font-bold text-xl">Secured Payment</h3>
+                <p class="text-sm text-gray-500">Your data is secured</p>
+            </div>
+        </div>
+
+        <div class="flex items-center space-x-4 px-0 md:px-4">
+            <img src="./assets/image/special gift.png" alt="Gifts" class="h-10 w-10">
+            <div>
+                <h3 class="font-bold text-xl">Special Gifts</h3>
+                <p class="text-sm text-gray-500">Assured gifts for all Orders</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-12 font-['Comme']">
+    
+    <div class="flex justify-between items-center mb-10">
+        <h2 class="text-3xl font-bold text-black">Latest Products</h2>
+        <a href="#" class="flex items-center font-bold text-xl hover:text-[#248283] transition-colors">
+            View All <span class="ml-2">→</span>
+        </a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <a href="ajaz.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square">
+                <img src="./assets/image/latest home image 1.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight">PlayStation PS5 Disc Drive</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium uppercase">Sony</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span class="text-gray-300">★</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <span class="text-black-400 line-through text-lg">₹ 1500</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 1299</span>
+            </div>
+        </a>
+
+        <a href="amazon alex.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square">
+                <img src="./assets/image/latest home image 2.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight">DJI Mini 4 Pro Drone Fly</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium uppercase">DJI</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <span class="text-black-400 line-through text-lg">₹ 8000</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 7450</span>
+            </div>
+        </a>
+         <a href="ancersound.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square">
+                <img src="./assets/image/latest home image 3.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight">OnePlus Buds Pro Lite 3</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium uppercase">One Plus</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <span class="text-black-400 line-through text-lg">₹ 750</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 685</span>
+            </div>
+        </a>
+         <a href="jblwireless.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square">
+                <img src="./assets/image/latest home image 4.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight">Xiaomi Mi Mop X20+ Vacuum Cleaner</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium uppercase">Xiaomi</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <span class="text-black-400 line-through text-lg">₹ 12000</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 7450</span>
+            </div>
+        </a>
+</div>
+</section>
+     <section class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+    
+    <a href="tablet.html" class="relative group overflow-hidden rounded-2xl h-[300px] flex items-center">
+        <img src="./assets/image/poster home 1.png" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+        
+        <div class="relative z-10 px-10 space-y-3">
+            <h3 class="text-white text-2xl font-bold leading-tight">Latest Xiaomi Mobiles <br> exclusive at our Website</h3>
+            <p class="text-white text-lg font-medium">From ₹ 18,000</p>
+            <div class="flex items-center text-white font-bold text-2xl group-hover:underline">
+                Shop Now <span class="ml-2 bg-white text-black rounded-full w-6 h-6 flex items-center justify-center text-xs">→</span>
+            </div>
+        </div>
+    </a>
+
+    <a href="apple.html" class="relative group overflow-hidden rounded-2xl h-[300px] flex items-center">
+        <img src="./assets/image/poster home 2.png" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+        
+        <div class="relative z-10 px-10 space-y-3">
+            <h3 class="text-white text-2xl font-bold leading-tight">MacBook Pro <br> with Smart Phone</h3>
+            <p class="text-white text-lg font-medium">From ₹ 40,000</p>
+            <div class="flex items-center text-white font-bold text-2xl group-hover:underline">
+                Shop Now <span class="ml-2 bg-white text-black rounded-full w-6 h-6 flex items-center justify-center text-xs">→</span>
+            </div>
+        </div>
+    </a>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-12">
+    
+    <div class="flex justify-between items-center mb-10">
+        <h2 class="text-3xl font-bold text-black font-['Comme']">Best Sellers</h2>
+        <a href="#" class="flex items-center font-bold text-xl hover:text-[#248283] transition-colors">
+            View All <span class="ml-2">→</span>
+        </a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <a href="appleipad.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square flex items-center justify-center">
+                <img src="./assets/image/robot 10.png" class="w-[80%] h-auto object-contain group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight h-14 overflow-hidden">Xiaomi Air Purifier 4 Compact</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium">Xiaomi</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span class="text-gray-300">★</span>
+            </div>
+            <div class="flex items-center space-x-3 font-['Comme']">
+                <span class="text-gray-400 line-through text-lg">₹ 2000</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 1800</span>
+            </div>
+        </a>
+
+        <a href="amazon alex.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square flex items-center justify-center">
+                <img src="./assets/image/best sellers home 2.png" class="w-[80%] h-auto object-contain group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight h-14 overflow-hidden">Ark Built-in Lightning Connector</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium">ARK</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="flex items-center space-x-3 font-['Comme']">
+                <span class="text-gray-400 line-through text-lg">₹ 8000</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 7450</span>
+            </div>
+        </a>
+             <a href="amazonfire.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square flex items-center justify-center">
+                <img src="./assets/image/best sellers home 3.png" class="w-[80%] h-auto object-contain group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight h-14 overflow-hidden">JBL Party Box 110- <br>Small</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium">JBL</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="flex items-center space-x-3 font-['Comme']">
+                <span class="text-gray-400 line-through text-lg">₹ 750</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 695</span>
+            </div>
+        </a>
+           <a href="amazonfire.html" class="group border border-gray-100 rounded-xl p-4 hover:shadow-2xl transition-all duration-300 bg-white">
+            <div class="overflow-hidden rounded-lg mb-4 bg-gray-50 aspect-square flex items-center justify-center">
+                <img src="./assets/image/accessories 6.png" class="w-[80%] h-auto object-contain group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <h3 class="font-bold text-lg mb-1 leading-tight h-14 overflow-hidden">Samsung Wireless <br> Mouse</h3>
+            <p class="text-gray-500 text-sm mb-2 font-medium">Samsung</p>
+            <div class="flex text-yellow-400 mb-4">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="flex items-center space-x-3 font-['Comme']">
+                <span class="text-gray-400 line-through text-lg">₹ 12000</span>
+                <span class="text-[#248283] font-bold text-2xl">₹ 7450</span>
+            </div>
+        </a>
+     </div>
+</section>
+     <section class="max-w-7xl mx-auto px-6 py-12 font-['Comme']">
+    <h2 class="text-3xl font-bold mb-8">Deal of the Day!</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="flex items-center p-4 border-2 border-[#248283] rounded-2xl bg-white space-x-4">
+            <img src="./assets/image/deal of the day 1.png" class="w-24 h-24 object-cover rounded-lg">
+            <div class="flex-1">
+                <h3 class="font-bold text-lg">Instax Mini 12 Camera</h3>
+                <p class="text-gray-500 text-sm">Fujifilm</p>
+                <p class="font-bold text-xl mb-2">₹ 4,450</p>
+                <a href="cart.html" class="inline-block bg-[#248283] text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-[#1a6364] transition-colors">ADD TO CART</a>
+            </div>
+        </div>
+
+        <div class="flex items-center p-4 border-2 border-[#248283] rounded-2xl bg-white space-x-4">
+            <img src="./assets/image/deal of the day 2.png" class="w-24 h-24 object-cover rounded-lg">
+            <div class="flex-1">
+                <h3 class="font-bold text-lg">Portable Projector</h3>
+                <p class="text-gray-500 text-sm">Anker</p>
+                <p class="font-bold text-xl mb-2">₹ 5,400</p>
+                <a href="cart.html" class="inline-block bg-[#248283] text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-[#1a6364] transition-colors">ADD TO CART</a>
+            </div>
+        </div>
+
+        <div class="flex items-center p-4 border-2 border-[#248283] rounded-2xl bg-white space-x-4">
+            <img src="./assets/image/deal of the day 3.png" class="w-24 h-24 object-cover rounded-lg">
+            <div class="flex-1">
+                <h3 class="font-bold text-lg">Magsafe Powerbank</h3>
+                <p class="text-gray-500 text-sm">Green Lion</p>
+                <p class="font-bold text-xl mb-2">₹ 1,200</p>
+                <a href="cart.html" class="inline-block bg-[#248283] text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-[#1a6364] transition-colors">ADD TO CART</a>
+            </div>
+        </div>
+    </div>
+</section>
+       <section class="bg-[#E7F3F3] py-16 px-6 overflow-hidden">
+     <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-10 font-['Comme']">Shop by Category</h2>
+        
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-4">
+            
+            <a href="headphones.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 1.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Apple Ipad</h4>
+                <p class="text-lg text-gray-500">12 products</p>
+            </a>
+
+            <a href="earbuds.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 2.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Earbuds</h4>
+                <p class="text-lg text-gray-500">20 products</p>
+            </a>
+                <a href="smartwatch.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 3.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Smart Watch</h4>
+                <p class="text-lg text-gray-500">13 products</p>
+            </a>
+               <a href="speaker.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 4.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Speaker</h4>
+                <p class="text-lg text-gray-500">27 products</p>
+            </a>
+              <a href="accessories.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 5.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Gaming</h4>
+                <p class="text-lg text-gray-500">20 products</p>
+            </a>
+             <a href="jblwireless.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 6.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Head Phones</h4>
+                <p class="text-lg text-gray-500">20 products</p>
+            </a>
+             <a href="accessories.html" class="flex flex-col items-center group">
+                <div class="bg-white p-4 rounded-xl shadow-sm mb-4 transition-transform duration-300 group-hover:-translate-y-2">
+                    <img src="./assets/image/shop home 7.png" class="w-30 h-30 object-contain">
+                </div>
+                <h4 class="font-bold text-xl">Mouse</h4>
+                <p class="text-lg text-gray-500">13 products</p>
+            </a>
+        </div>
+    </div>
+</section>
+        <section class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <a href="earbuds.html" class="relative group block rounded-3xl overflow-hidden bg-[#D9C5B2] h-[350px] transition-transform hover:-translate-y-2 duration-300">
+        <div class="p-8 text-center text-white">
+            <h3 class="text-2xl font-bold mb-4">Buy Airpods Max Bluetooth</h3>
+            <img src="./assets/image/ear buds poster home.png" class="w-auto h-auto object-contain mx-auto group-hover:scale-110 transition-transform duration-500">
+            <div class="mt-6 bg-white text-black px-6 py-2 rounded-full inline-flex items-center font-bold text-sm">
+                Shop Now <span class="ml-2">→</span>
+            </div>
+        </div>
+    </a>
+
+    <a href="ps4.html" class="relative group block rounded-3xl overflow-hidden bg-[#E3D5B8] h-[350px] transition-transform hover:-translate-y-2 duration-300">
+        <div class="p-8 text-center text-white">
+            <h3 class="text-2xl font-bold mb-4">Get Wireless Matte Mouse</h3>
+            <img src="./assets/image/mouse poster home.png" class="w-auto h-auto object-contain mx-auto group-hover:scale-110 transition-transform duration-500">
+            <div class="mt-6 bg-white text-black px-6 py-2 rounded-full inline-flex items-center font-bold text-sm">
+                Shop Now <span class="ml-2">→</span>
+            </div>
+        </div>
+    </a>
+
+    <a href="smartwatch.html" class="relative group block rounded-3xl overflow-hidden bg-[#D3D9B5] h-[350px] transition-transform hover:-translate-y-2 duration-300">
+        <div class="p-8 text-center text-white">
+            <h3 class="text-2xl font-bold mb-4">Buy Huami Smart Watch</h3>
+            <img src="./assets/image/smart watch poster home.png" class="w-auto h-auto object-contain mx-auto group-hover:scale-110 transition-transform duration-500">
+            <div class="mt-6 bg-white text-black px-6 py-2 rounded-full inline-flex items-center font-bold text-sm">
+                Shop Now <span class="ml-2">→</span>
+            </div>
+        </div>
+    </a>
+</section>
+   </main>
+     <footer class="bg-black text-white pt-16 pb-8 px-6 font-['Comme']">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">Discover</h4>
+            <ul class="space-y-4 text-white-400">
+                <li><a href="delivery terms.html" class="hover:text-white transition-colors">Delivery Terms</a></li>
+                <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+                <li><a href="how to place.html" class="hover:text-white transition-colors">How to Place Order</a></li>
+                <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">Continue Shopping</h4>
+            <ul class="space-y-4 text-gray-400">
+                <li><a href="#" class="hover:text-white transition-colors">Small Gadgets</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Gaming</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Smart Watch</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Headphones</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">S.T.Tech</h4>
+            <div class="space-y-4 text-gray-400">
+                <p>No.5, South Fairlands, <br> Yercaud Main Road, Salem, <br> Tamilnadu</p>
+                <p class="font-bold text-white">+91 90000 90101</p>
+                <p class="font-bold text-white">+91 92102 54879</p>
+                <a href="mailto:info@srtech.com" class="block hover:text-white transition-colors">info@srtech.com</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-gray-800 pt-8 text-center">
+        <div class="flex justify-center space-x-6 mb-6">
+    <a href="#" class="text-white hover:text-blue-400 transition-colors text-2xl">
+        <i class="bi bi-twitter-x"></i>
+    </a>
+    <a href="#" class="text-white hover:text-blue-600 transition-colors text-2xl">
+        <i class="bi bi-facebook"></i>
+    </a>
+    <a href="#" class="text-white hover:text-pink-500 transition-colors text-2xl">
+        <i class="bi bi-instagram"></i>
+    </a>
+    <a href="#" class="text-white hover:text-blue-500 transition-colors text-2xl">
+        <i class="bi bi-linkedin"></i>
+    </a>
+    <a href="#" class="text-white hover:text-red-500 transition-colors text-2xl">
+         <i class="bi bi-youtube"></i>
+    </a>
+</div>
+        <p class="text-gray-500 text-xl font-bold">S.T. TECH © 2020. All Rights Reserved</p>
+    </div>
+</footer>
+
+    
+</body>
+</html>

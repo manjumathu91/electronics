@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Electronics Gadgets</title>
+    <!--Tailwind Css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Broostrap Icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+
+       <style>
+        * {
+            box-sizing: border-box;
+            
+        }
+        body {
+            font-family: 'Comme';
+            overflow-x: hidden;
+        }
+        
+       </style>
+    
+</head>
+<body>
+<!--Green Top Bar-->
+    <div class="bg-[#1796A5] text-white text-center py-2 text-sm font-semibold tracking-wide uppercase">
+  Summer Sale is Back! Get upto 40% Discount on Headphones!
+     </div>
+<!--Nav Bar-->
+    <nav class="bg-white px-6 md:px-12 py-4 shadow-sm relative border-b border-gray-100">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <a href="index.html" class="flex flex-col items-center">
+                <img src="./assets/image/logo.png" alt="ST" class="h-12 w-auto">  </a>
+
+          <label for="menu-toggle" class="lg:hidden cursor-pointer block text-gray-700">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </label>
+
+            <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+            <div class="hidden lg:flex items-center space-x-12">
+                <a href="categories.html" class="font-bold text-gray-800  hover:text-[#1796A5]  hover:underline  tracking-wide text-sm uppercase" style="font-size: 18px;">Categories</a>
+                <a href="about.html" class="font-bold text-gray-800 hover:text-[#1796A5] hover:underline tracking-wide text-sm uppercase" style="font-size: 18px;">About Us</a>
+            </div>
+
+            <div class="hidden lg:flex items-center space-x-6">
+                <div class="relative flex items-center border-2 border-[#1796A5] rounded-full px-4 py-1.5 w-64">
+                    <input type="text" placeholder="Search" class="outline-none text-sm  w-full bg-transparent">
+                    <button><img src="./assets/image/search home.png" class="h-4 w-4 opacity-70"></button>
+                </div>
+                <a href="cart.html" class="hover:scale-110 transition-transform"><img src="./assets/image/cart home.png" class="h-6 w-6"></a>
+                <a href="user.html" class="hover:scale-110 transition-transform"><img src="./assets/image/user home.png" class="h-6 w-6"></a>
+            </div>
+
+            <div class="peer-checked:flex hidden flex-col lg:hidden absolute top-full left-0 w-full bg-white shadow-xl z-50 p-6 space-y-4 border-t-2 border-gray-50">
+                <a href="categories.html" class="font-bold text-gray-800 text-lg border-b pb-2">Categories</a>
+                <a href="about.html" class="font-bold text-gray-800 text-lg border-b pb-2">About Us</a>
+                <div class="flex items-center justify-around py-4 bg-gray-50 rounded-lg">
+                    <img src="./assets/image/search home.png" class="h-6 w-6">
+                    <a href="cart.html" class="hover:scale-110 transition-transform"><img src="./assets/image/cart home.png" class="h-6 w-6"></a>
+                    <a href="user.html" class="hover:scale-110 transition-transform"><img src="./assets/image/user home.png" class="h-6 w-6"></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+      <section class="max-w-5xl mx-auto px-6 py-16 font-['Comme'] text-gray-800 leading-relaxed bg-white">
+    
+    <h1 class="text-3xl md:text-4xl font-bold text-black border-b-2 border-gray-100 pb-4 mb-10">
+        Delivery Terms and Conditions
+    </h1>
+
+    <div class="space-y-12">
+        
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-black">1. Delivery Services</h2>
+            <p class="text-lg">We offer delivery services for all orders made on our website. Our delivery service options include:</p>
+            <ul class="list-disc ml-6 space-y-3 text-lg">
+                <li><span class="font-bold">Doorstep delivery:</span> This is our standard delivery service for our customers in Male' and Hulhumale. We normally deliver within same day.</li>
+                <li><span class="font-bold">Boat delivery:</span> We deliver to boats and ferries for our customers who are based in the islands.</li>
+                <li><span class="font-bold">Resort delivery:</span> This option is for our customers from the resorts. We arrange delivery to resort speedboats, supply boats & Male' office.</li>
+                <li><span class="font-bold">Call for delivery:</span> This is for those customers who are not sure where they will be during our delivery times, we will deliver to your location after giving you a call.</li>
+            </ul>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-black">2. Delivery Charges</h2>
+            <p class="text-lg">
+                We offer free deliveries for all orders above <span class="font-bold">500rf</span>, while deliveries below this amount can incur a delivery fee. 
+                We reserve the right to include any charges (if any) for the deliveries that might include boat fees or pickup/car charges. The customer will be informed prior to delivery.
+            </p>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-black">3. Delivery Schedule</h2>
+            <p class="text-lg">
+                Delivery times are estimated. We will do our best to deliver your order within the estimated time slot and in case of any delays we will try to inform the customer as soon as practicable. 
+                Advanced notice for all deliveries will be appreciated. However, if anything is urgent, you can contact us directly and we will try our best to fit the delivery as requested.
+            </p>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-black">4. Delivery Address</h2>
+            <p class="text-lg">
+                Please ensure you provide us with the correct delivery details so that we can deliver in an efficient and timely manner. 
+                For boat deliveries and resort deliveries, in cases where the boats or ferries depart early or refuse the package, we will inform our customer and try to come to a solution together. 
+                We can also mention the customer details (or any other information) on the package. Please inform our team and we will arrange it for you.
+            </p>
+        </div>
+
+        <div class="space-y-4 bg-gray-50 p-6 rounded-xl border-l-4 border-[#1796A5]">
+            <h2 class="text-2xl font-bold text-black">5. Delivery Damages or Losses</h2>
+            <p class="text-lg">
+                We take every precaution to ensure your package is delivered to you in good condition. However, in the unlikely event that the package is damaged or lost during delivery, please notify us immediately via our customer support channels.
+            </p>
+            <div class="pt-2 font-bold">
+                <p>Phone: +960 7378882</p>
+                <p>Email: im.tech.mv@gmail.com</p>
+            </div>
+            <p class="italic text-gray-600 mt-2">We will investigate the matter and offer a suitable solution.</p>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-black">6. Returns & Refunds</h2>
+            <p class="text-lg font-semibold">
+                For all purchases we will allow Forty-Eight Hours for the customer to check for any manufacturer defects.
+            </p>
+            <p class="text-lg">
+                On the unlikely event of such cases, we will address the issue as per company policies. All returned items are required to be in the packaging as provided during the time of purchase.
+            </p>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-black">7. Delivery Modifications</h2>
+            <p class="text-lg">
+                We reserve the right to modify or amend these delivery terms and conditions at any time. Please check our page regularly for updates.
+            </p>
+        </div>
+
+    </div>
+</section>
+    <footer class="bg-black text-white pt-16 pb-8 px-6 font-['Comme']">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+        
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">Discover</h4>
+            <ul class="space-y-4 text-white-400">
+                <li><a href="#" class="hover:text-white transition-colors">Delivery Terms</a></li>
+                <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+                <li><a href="how to place.html" class="hover:text-white transition-colors">How to Place Order</a></li>
+                <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">Continue Shopping</h4>
+            <ul class="space-y-4 text-gray-400">
+                <li><a href="#" class="hover:text-white transition-colors">Small Gadgets</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Gaming</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Smart Watch</a></li>
+                <li><a href="#" class="hover:text-white transition-colors">Headphones</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h4 class="font-bold text-xl mb-6 uppercase tracking-wider">S.T.Tech</h4>
+            <div class="space-y-4 text-gray-400">
+                <p>No.5, South Fairlands, <br> Yercaud Main Road, Salem, <br> Tamilnadu</p>
+                <p class="font-bold text-white">+91 90000 90101</p>
+                <p class="font-bold text-white">+91 92102 54879</p>
+                <a href="mailto:info@srtech.com" class="block hover:text-white transition-colors">info@srtech.com</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-gray-800 pt-8 text-center">
+        <div class="flex justify-center space-x-6 mb-6">
+    <a href="#" class="text-white hover:text-blue-400 transition-colors text-2xl">
+        <i class="bi bi-twitter-x"></i>
+    </a>
+    <a href="#" class="text-white hover:text-blue-600 transition-colors text-2xl">
+        <i class="bi bi-facebook"></i>
+    </a>
+    <a href="#" class="text-white hover:text-pink-500 transition-colors text-2xl">
+        <i class="bi bi-instagram"></i>
+    </a>
+    <a href="#" class="text-white hover:text-blue-500 transition-colors text-2xl">
+        <i class="bi bi-linkedin"></i>
+    </a>
+    <a href="#" class="text-white hover:text-red-500 transition-colors text-2xl">
+         <i class="bi bi-youtube"></i>
+    </a>
+</div>
+        <p class="text-gray-500 text-xl font-bold">S.T. TECH © 2020. All Rights Reserved</p>
+    </div>
+</footer>
+</body>
+</html>
